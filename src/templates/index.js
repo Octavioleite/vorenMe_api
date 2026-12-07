@@ -28,13 +28,14 @@ import professor from "./professor.js";
 import maquiadora from "./maquiadora.js";
 import arquiteto from "./arquiteto.js";
 import musico from "./musico.js";
+import tecnologia from "./tecnologia.js";
 import simples from "./simples.js";
 
 // ponytail: modelos em arquivo, não no banco — mover para uma tabela quando alguém precisar editá-los sem deploy.
 export default [
   influenciadora, loja, revendedora, restaurante, confeitaria,
   clinicaMedica, odontologia, psicologia, fisioterapia, nutricionista, personalTrainer,
-  esteticaAutomotiva, lojaCarros, oficinaMecanica, prestadorServicos,
+  esteticaAutomotiva, lojaCarros, oficinaMecanica, prestadorServicos, tecnologia,
   salaoBeleza, esteticista, barbearia, nailDesigner, lashDesigner, maquiadora,
   tatuagem, petShop, professor, musico, arquiteto,
   advocacia, contador, corretorImoveis, fotografo, simples,

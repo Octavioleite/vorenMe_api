@@ -1,7 +1,7 @@
 // Validação do CreatorConfig (vorenMe_app/src/config/types.ts).
 // ponytail: espelha o tipo TS à mão — se os dois começarem a divergir, extrair um schema compartilhado.
 
-const STYLES = ["criador", "forte", "tinta", "atelie", "sereno", "glam", "clinica", "leve", "sobrio", "palco", "oficio", "galeria", "simples"];
+const STYLES = ["criador", "forte", "tinta", "atelie", "sereno", "glam", "clinica", "leve", "sobrio", "palco", "oficio", "galeria", "tech", "simples"];
 const PLATFORMS = ["instagram", "tiktok", "youtube", "pinterest", "spotify", "x", "website"];
 const LABEL_KEYS = [
   "socials", "featured", "now", "brands", "whatsapp", "email", "saveContact", "share", "linkCopied",
